@@ -1,0 +1,51 @@
+:root {
+  --bg: #f4f7f8;
+  --surface: #ffffff;
+  --text: #3d4a4f;
+  --text-strong: #142126;
+  --muted: #6b7a80;
+  --border: #dce5e8;
+  --accent: #0f766e;
+  --accent-soft: #e6f4f2;
+  --accent-strong: #0b5c56;
+  --sidebar: #0f2f33;
+  --sidebar-text: #d7e6e8;
+  --shadow: 0 10px 30px rgba(15, 47, 51, 0.06);
+  --sans: "Segoe UI", system-ui, sans-serif;
+
+  font-family: var(--sans);
+  line-height: 1.5;
+  font-weight: 400;
+  color: var(--text);
+  background: var(--bg);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  min-height: 100%;
+}
+
+body {
+  min-width: 320px;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+}
