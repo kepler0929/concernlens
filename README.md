@@ -3,6 +3,10 @@
 基于定性研究的客户关切分析工作台  
 Research-Informed Customer Insight Dashboard
 
+**在线演示 / Live Demo:** [https://concernlens.netlify.app/](https://concernlens.netlify.app/)
+
+**GitHub:** [kepler0929/concernlens](https://github.com/kepler0929/concernlens)
+
 **语言 / Language**
 
 - [中文介绍](#zh)
@@ -136,14 +140,14 @@ npm.cmd run lint
 - 数据是固定的 12 条虚构案例，没有账号系统或数据库。
 - Insights 是示意性阅读，不是统计结论，也不是自动分析流水线。
 - 没有 AI 功能会对新反馈分类或起草证据引语。
-- 公开仓库、在线演示和产品截图尚未放上。
+- 产品截图尚未放上。
 
 ### 截图与在线演示
 
 | 项目 | 状态 |
 | --- | --- |
-| GitHub 仓库 | 待补充 |
-| 在线演示 | 待补充 |
+| GitHub 仓库 | [kepler0929/concernlens](https://github.com/kepler0929/concernlens) |
+| 在线演示 | [https://concernlens.netlify.app/](https://concernlens.netlify.app/) |
 | 产品截图 | 待补充 |
 
 <a id="en"></a>
@@ -272,12 +276,12 @@ npm.cmd run lint
 - The dataset is a fixed set of 12 fictional cases. There is no account system or database.
 - Insights are illustrative readings, not statistical findings or an automated analysis pipeline.
 - No AI feature classifies new feedback or drafts evidence quotes.
-- A public repository, hosted demo, and screenshots are not included yet.
+- Screenshots are not included yet.
 
 ### Screenshots and Live Demo
 
 | Item | Status |
 | --- | --- |
-| GitHub repository | To be added |
-| Live demo | To be added |
+| GitHub repository | [kepler0929/concernlens](https://github.com/kepler0929/concernlens) |
+| Live demo | [https://concernlens.netlify.app/](https://concernlens.netlify.app/) |
 | Screenshots | To be added |
